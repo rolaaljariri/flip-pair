@@ -1,0 +1,23 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Rye&display=swap');
+
+
+:root{
+--h1: 35px;
+  --h2: 32px;
+  --h3: 28px;
+  --h4: 24px;
+  --h5: 20px;
+  --h6: 16px;
+
+--color--velvet:#590e15;
+--color-gray:#302f2d;
+--color-cream:#fbeccb;
+--color-gold:#cea458;
+
+
+--font-rye:"Rye", serif;
+
+
+}
